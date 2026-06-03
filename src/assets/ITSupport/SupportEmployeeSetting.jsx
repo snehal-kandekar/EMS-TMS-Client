@@ -1319,7 +1319,10 @@ const resetFilter = () => {
                         ? viewTicket.attachment.map((file, i) => (
                             <div key={i}>
                              <a
-                            href={file.replace("/upload/", "/upload/fl_attachment/")}
+                            // href={file.replace("/upload/", "/upload/fl_attachment/")}
+                              href={file}
+                              target="_blank"
+  rel="noopener noreferrer"
                             download
                             className="btn btn-sm btn-outline-primary mb-1"
                           >
